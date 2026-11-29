@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letovi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Letovi</h1>
+
+<form id="filter-form">
+    <input type="text" id="dep" placeholder="Poletuvanje (SKP)" maxlength="3">
+    <input type="text" id="arr" placeholder="Sletuvanje (VIE)" maxlength="3">
+    <input type="text" id="flight" placeholder="Broj na let (KE2051)">
+
+    <select id="status">
+        <option value="">Site statusi</option>
+        <option value="scheduled">scheduled</option>
+        <option value="active">active</option>
+        <option value="landed">landed</option>
+        <option value="cancelled">cancelled</option>
+        <option value="incident">incident</option>
+        <option value="diverted">diverted</option>
+    </select>
+
+    <button type="submit">Prebaraj</button>
+</form>
+
+<p id="message"></p>
+
+<table>
+    <thead>
+    <tr>
+        <th>Let</th>
+        <th>Aviokompanija</th>
+        <th>Od</th>
+        <th>Do</th>
+        <th>Poletuvanje</th>
+        <th>Sletuvanje</th>
+        <th>Status</th>
+    </tr>
+    </thead>
+    <tbody id="flights-body"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
